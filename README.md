@@ -4,7 +4,7 @@ Short analyses of open datasets and published benchmarks. Each note starts with 
 
 ## Analyses
 
-The first notes are in preparation. Published entries will appear here by year, with the dataset, scientific question, and a link to the comparison.
+Published notes will appear here by year, with the dataset, scientific question and a link to the comparison. The archive is awaiting its first note.
 
 ## Suggest a correction or request removal
 
@@ -12,4 +12,4 @@ Open an issue with the note’s title, public accession and the row or assumptio
 
 The [MIT license](LICENSE) covers the repository’s original scripts and their usage documentation. Dataset and third-party material rights are recorded separately with each study. Cite the original authors when reusing their work.
 
-[Note template](_template/) · [Contribution guide](CONTRIBUTING.md) · [Lixiviant workflow documentation](https://lixiviant.ai/docs/)
+[Lixiviant Analyses](https://lixiviant.ai/analyses/) · [Note template](_template/) · [Contribution guide](CONTRIBUTING.md) · [Workflow documentation](https://lixiviant.ai/docs/)
