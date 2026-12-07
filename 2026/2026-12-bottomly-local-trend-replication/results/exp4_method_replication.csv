@@ -1,0 +1,11 @@
+method_or_group,category,n_calls,ho_same_sign_n,ho_same_sign_pct,ho_d2_p05_n,ho_d2_p05_pct,ho_d2_fdr10_n,ho_d2_fdr10_pct,ho_edger_fdr10_n,ho_edger_fdr10_pct,ho_lix_fdr10_n,ho_lix_fdr10_pct,ho_perm_p05_n,ho_perm_p05_pct,ho_perm_bh10_n,ho_perm_bh10_pct,ho_opp_d2_p05_n,exact_3v3_min_p_hits,exact_3v3_min_p_pct,note
+Shared (parametric and local),partition,415,394,94.9,335,80.7,313,75.4,307,74.0,313,75.4,329,79.3,281,67.7,6,407,98.1,Called at FDR < 0.1 by both DESeq2 parametric and local
+Local-only extra,partition,407,360,88.5,212,52.1,169,41.5,169,41.5,169,41.5,200,49.1,148,36.4,9,359,88.2,Added only when switching fitType from parametric to local
+Parametric-only,partition,12,9,75.0,6,50.0,6,50.0,6,50.0,5,41.7,7,58.3,6,50.0,0,6,50.0,Called by parametric only
+DESeq2 parametric (default),method,427,403,94.4,341,79.9,319,74.7,313,73.3,318,74.5,336,78.7,287,67.2,6,413,96.7,"Lior Pachter baseline: 427 calls, median trend 0.0446"
+DESeq2 parametric (no filter),method,421,397,94.3,336,79.8,315,74.8,309,73.4,314,74.6,331,78.6,284,67.5,6,407,96.7,"independentFiltering=FALSE, cooksCutoff=FALSE"
+DESeq2 local (default),method,822,754,91.7,547,66.5,482,58.6,476,57.9,482,58.6,529,64.4,429,52.2,15,766,93.2,"Lior Pachter baseline: 822 calls, median trend 0.0309 (0.69x)"
+Lixiviant Bulk (NB GLM),method,419,394,94.0,331,79.0,310,74.0,304,72.6,310,74.0,324,77.3,277,66.1,6,404,96.4,"10,575 tested genes (>=1 count in >=3 mice); 408/421 shared with DESeq2 parametric (no filter)"
+edgeR QL,method,471,441,93.6,359,76.2,332,70.5,331,70.3,330,70.1,352,74.7,301,63.9,6,469,99.6,"Same 10,581 genes, glmQLFit + glmQLFTest"
+DESeq2 useT=TRUE,method,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0,0.0,0 calls for both parametric and local on Exp 4 (df=4)
+Lixiviant Bulk (exact 3v3),method,0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0.0,0,0,0.0,"0 calls across 10,575 genes; C(6,3)=20 assignments, min raw p=0.10, min BH=0.4338"

@@ -4,7 +4,9 @@ Short analyses of open datasets and published benchmarks. Each note starts with 
 
 ## Analyses
 
-Published notes will appear here by year, with the dataset, scientific question and a link to the comparison. The archive is awaiting its first note.
+### [2026](2026/)
+
+- [Do DESeq2's extra local-trend calls replicate across batches?](2026/2026-12-bottomly-local-trend-replication/) — Mouse striatum bulk RNA-seq (Bottomly et al., 2011, `SRP004777`; following Pachter, 2026). Tests whether the 407 extra Experiment 4 (`3 vs. 3`) `fitType = "local"` calls replicate in the 14 held-out mice from Experiments 6 & 7, across all three leave-one-batch-out folds, and under exact finite-sample randomization.
 
 ## Suggest a correction or request removal
 

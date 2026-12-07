@@ -1,0 +1,47 @@
+{
+  "workflow": "expression.complete.bulk",
+  "version": "3",
+  "inputs": {
+    "counts": "bottomly_exp4_3v3_counts.tsv",
+    "metadata": "bottomly_exp4_3v3_metadata.tsv"
+  },
+  "options": {
+    "schema": "lixiviant.expression.request.v1",
+    "workflow": "bulk-differential",
+    "experiment": {
+      "format": "tsv",
+      "assay_type": "bulk_rnaseq",
+      "taxon_id": 10090,
+      "gene_namespace": "ensembl_gene",
+      "annotation_release": "recount-bottomly-2011",
+      "counts_orientation": "genes_x_observations",
+      "counts_path": "artifact://counts",
+      "metadata_path": "artifact://metadata",
+      "metadata_observation_id_column": "observation_id"
+    },
+    "design": {
+      "replication": "unpaired",
+      "terms": [
+        "condition"
+      ],
+      "reference_levels": {
+        "condition": "B6"
+      }
+    },
+    "contrasts": [
+      {
+        "contrast_id": "D2_vs_B6",
+        "factor": "condition",
+        "control": "B6",
+        "treatment": "D2"
+      }
+    ],
+    "options": {
+      "backend_engine": "PyDESeq2",
+      "alpha": "1/10",
+      "seed": 20261207,
+      "min_gene_count": 1,
+      "max_exact_permutations": 100000
+    }
+  }
+}

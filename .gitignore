@@ -41,3 +41,5 @@ Thumbs.db
 *.json
 *.csv
 !summary_table.csv
+!**/lixiviant_request.json
+!**/results/*.csv
