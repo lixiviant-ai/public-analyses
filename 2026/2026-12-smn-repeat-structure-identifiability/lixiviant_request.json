@@ -1,0 +1,67 @@
+{
+  "workflow": "variant.design_distinguishing_assay",
+  "version": "1",
+  "inputs": {
+    "request": {
+      "schema": "lixiviant.variant.math.request.v3",
+      "operation": "distinguishing_observation_design",
+      "model": {
+        "engine": "distinguishing_observation_design",
+        "model_version": "v10-deterministic-design-v1",
+        "outcome_model": "deterministic_exact",
+        "guarantee": "universal_nonadaptive",
+        "family": {
+          "kind": "diploid_parity_graph",
+          "vertices": [
+            "cenSMN_B1",
+            "arm_C0_NAIP",
+            "telSMN_B2",
+            "arm_T1_Xd"
+          ],
+          "links": []
+        },
+        "target": {
+          "kind": "pair_parity",
+          "sites": [
+            "cenSMN_B1",
+            "telSMN_B2"
+          ]
+        },
+        "assays": [
+          {
+            "id": "ul_ont_100kb_cenSMN_B1_to_C0_NAIP",
+            "left": "cenSMN_B1",
+            "right": "arm_C0_NAIP",
+            "cost": "2"
+          },
+          {
+            "id": "ul_ont_100kb_telSMN_B2_to_T1_Xd",
+            "left": "telSMN_B2",
+            "right": "arm_T1_Xd",
+            "cost": "2"
+          },
+          {
+            "id": "parental_trio_phase_bridge",
+            "left": "cenSMN_B1",
+            "right": "telSMN_B2",
+            "cost": "6"
+          },
+          {
+            "id": "optical_map_or_t2t_span_gt_700kb",
+            "left": "cenSMN_B1",
+            "right": "telSMN_B2",
+            "cost": "10"
+          }
+        ],
+        "source": {
+          "source_id": "hprc-r2-smn-4landmark-cis-trans-v1",
+          "reference_id": "Diploid-Genomics-Inc/smn-repeat-structure",
+          "menu_id": "smn-clinical-reflex-trio-or-optical-v1",
+          "physical_menu_premise_id": "trio-or-optical-map-bridges-594-to-694kb-palindrome",
+          "cost_unit": "relative_assay_units"
+        }
+      }
+    }
+  },
+  "options": {}
+}

@@ -1,0 +1,5 @@
+haplotype,superpop,pop,genbank_accession,arrangement,upstream_diffs,upstream_sites,upstream_per_kb,downstream_diffs,downstream_sites,downstream_per_kb,downstream_to_upstream_ratio,quartet_up_12_13_14,quartet_dn_12_13_14
+HG01099 mat,AMR,PUR,JBHDRQ010000003.1,2- 1+,3,24854,0.12,19,3070,6.19,51.3,0:11:0,7:0:0
+HG00408 mat,EAS,CHS,CM085968.1,2- 1+,7,24854,0.28,19,3069,6.19,22.0,0:9:0,7:0:0
+HG01884 mat,AFR,ACB,CM086421.1,2- 1+,11,24853,0.44,19,3070,6.19,14.0,1:8:0,7:0:0
+HG00097 hap1,EUR,GBR,CM094063.1,2- 1+,17,24850,0.68,14,3070,4.56,6.7,0:8:1,5:1:0

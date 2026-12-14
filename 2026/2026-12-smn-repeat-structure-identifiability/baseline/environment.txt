@@ -1,0 +1,10 @@
+Python 3.13 (standard library only for baseline/reproduce_smn_analysis.py; TZ=UTC)
+Matplotlib (Agg backend) via figures/lixfig.py for figures/render.py
+Lixiviant catalogue workflows verified on 2026-12-14:
+  - variant.design_distinguishing_assay (version 1)
+  - sequence.paralog-molecule-support.v1 (version 1)
+  - sequence.design-window-seeds.v1 (version 1)
+  - sequence.alignment-uniform-phylogeny.v1 (version 1)
+  - phylo.sequence.jc.raw (version 3)
+  - phylo.sequence.tn93.raw (version 1)
+  - phylo.network.dna.raw (version 1)

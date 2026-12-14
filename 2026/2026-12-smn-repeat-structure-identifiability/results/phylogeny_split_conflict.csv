@@ -1,0 +1,14 @@
+quartet_id,region,span_bp,taxon_1,taxon_2,taxon_3,taxon_4,sites_12_34,sites_13_24,sites_14_23,pdist_t1_t3_per_kb,pdist_t1_t2_per_kb,lixiviant_jc_eval_sites,lixiviant_jc_verified_split,interpretation
+A_B1_SMN2_chimp,whole,27926,HG01099_mat_A,HG01960_mat_B1,HG01099_mat_SMN2,ape_chimp,7,11,0,0.79,1.11,21998,"{A, SMN2} | {B1, chimp}",Upstream 8x length masks downstream conflict
+A_B1_SMN2_chimp,upstream,24856,HG01099_mat_A,HG01960_mat_B1,HG01099_mat_SMN2,ape_chimp,0,11,0,0.12,1.09,19544,"{A, SMN2} | {B1, chimp}",A and SMN2 share derived upstream bases (0.12/kb apart)
+A_B1_SMN2_chimp,downstream,3070,HG01099_mat_A,HG01960_mat_B1,HG01099_mat_SMN2,ape_chimp,7,0,0,6.19,1.30,2454,"{A, B1} | {SMN2, chimp}",Opposite split confirmed across intron 6-exon 8 (6.19/kb A-SMN2)
+A_B2_SMN2_chimp,whole,27926,HG01099_mat_A,HG01960_mat_B2,HG01099_mat_SMN2,ape_chimp,6,9,0,0.79,0.90,21999,none (unresolved),Opposing upstream (0:8) and downstream (6:1) signals cancel
+A_B2_SMN2_chimp,upstream,24856,HG01099_mat_A,HG01960_mat_B2,HG01099_mat_SMN2,ape_chimp,0,8,0,0.12,0.85,19544,none (unresolved),8 vs 0 sites (below finite-sample split threshold)
+A_B2_SMN2_chimp,downstream,3070,HG01099_mat_A,HG01960_mat_B2,HG01099_mat_SMN2,ape_chimp,6,1,0,6.19,1.30,2455,"{A, B2} | {SMN2, chimp}",Downstream SMN1-vs-SMN2 split confirmed
+A_B1_B2_SMN2,upstream,24856,HG01099_mat_A,HG01960_mat_B1,HG01960_mat_B2,HG01099_mat_SMN2,0,0,11,0.85,1.09,19869,"{A, SMN2} | {B1, B2}",Lineage B monophyly confirmed upstream (11 vs 0)
+A_B1_B2_SMN2,downstream,3070,HG01099_mat_A,HG01960_mat_B1,HG01960_mat_B2,HG01099_mat_SMN2,1,0,0,1.30,1.30,2454,none (unresolved),Only 1 informative site downstream
+A_B1_SMN2_bonobo_crossdonor,upstream,24856,HG03017_pat_A1,HG02809_pat_B1,HG03583_hap2_SMN2,ape_bonobo,2,8,0,0.48,1.05,19573,none (unresolved),Cross-donor A-SMN2 is 0.48/kb (vs 0.12/kb same-hap); 8 vs 2 sites
+A_B1_SMN2_bonobo_crossdonor,downstream,3070,HG03017_pat_A1,HG02809_pat_B1,HG03583_hap2_SMN2,ape_bonobo,7,0,0,5.86,1.30,2454,"{A, B1} | {SMN2, bonobo}",Cross-donor downstream inversion confirmed (7 vs 0)
+Human_A_apes_root,whole,27926,HG01099_mat_A,ape_chimp,ape_gorilla,ape_orangutan,18,12,10,10.14,9.63,20075,none (unresolved),"Refuses {Human,Gorilla} (18 vs 12 vs 10 sites; IQ-TREE UFBoot 89%)"
+Human_A_apes_root,upstream,24856,HG01099_mat_A,ape_chimp,ape_gorilla,ape_orangutan,13,11,9,10.06,9.57,17633,none (unresolved),Unresolved under both JC and TN93 (13 vs 11 vs 9)
+Human_A_apes_root,downstream,3070,HG01099_mat_A,ape_chimp,ape_gorilla,ape_orangutan,5,1,1,10.76,10.10,2442,none (unresolved),Unresolved under both JC and TN93 (5 vs 1 vs 1)

@@ -1,0 +1,10 @@
+haplotype,superpop,pop,genbank_accession,arrangement,arm_form,SMN1_ex7,SMN1_ex8,h21,SMN1_sublineages,c3p80_alt,inter_copy_kb,cen_to_core_end_kb,role
+HG01960 mat,AFR,ACB,CM088673.1,1- 1+,C0|T1,2,2,0,"B1,B2",True,656.0,70.2,"Canonical AFR 2-copy B1+B2 chromosome (C0|T1, 656.0 kb span; 2+0 silent-carrier template)"
+HG03583 hap2,AFR,MSL,JBHIKB010000004.1,2-,NO_PAL|NO_PAL,0,0,0,none,False,NA,NA,"AFR 0-copy SMN1 deletion chromosome (2-, MSL; pairs with HG01960 mat for 2+0 witness)"
+HG00128 hap2,EUR,GBR,CM090095.1,2- 1+,NO_PAL|NO_PAL,1,1,0,B2,False,NA,NA,"Only balanced single-copy B2 chromosome in HPRC (EUR/GBR, 2- 1+, h21=0)"
+HG02809 pat,AFR,GWD,CM088344.1,2- 1+,C0|T0,1,1,0,B1,True,674.7,70.2,AFR single-copy B1 chromosome on C0|T0 with SMN2 at cenSMN & B1 at telSMN (h21=0; pairs with HG00128 hap2 to alias all unphased markers)
+HG03050 mat,AFR,GWD,CM098776.1,1+ h21+,NO_PAL|NO_PAL,1,2,1,B2,False,NA,NA,"AFR single-copy B2 chromosome (1+ h21+, ex7=1, ex8=2; filtered by exon-8 balance)"
+HG03453 mat,AFR,MSL,JAGYVV020000003.1,1+ h21+,NO_PAL|NO_PAL,1,2,1,B2,False,NA,NA,"Second AFR single-copy B2 chromosome (1+ h21+, ex7=1, ex8=2; filtered by exon-8 balance)"
+HG02559 pat,AFR,ACB,JAGYVK020000033.1,1- h21+,C0|T0,1,2,1,B1,True,634.7,70.2,"AFR single-copy B1-at-cenSMN on C0 (1- h21+, ex7=1, ex8=2; 70.2 kb B1-to-C0 matches 2+0 at 100 kb, caught by exon-8 balance)"
+NA18879 hap1,AFR,YRI,CM099715.1,1- 1+,C0|T0,2,2,0,"B1,B2",False,673.2,70.2,AFR 2-copy B1+B2 C0|T0 chromosome lacking c.*3+80T>G (caught by B1+B2 private markers)
+HG01099 mat,AMR,PUR,JBHDRQ010000003.1,2- 1+,C1|T0,1,1,0,A,False,613.5,65.9,Reference 2- 1+ C1|T0 haplotype (A+SMN2: 0.12/kb upstream vs 6.19/kb downstream)
